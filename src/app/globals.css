@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 160 15% 8%; /* Fundo escuro esverdeado */
+    --foreground: 150 100% 85%; /* Texto verde claro */
+    --card: 155 20% 12%; /* Cards com tom verde escuro */
+    --card-foreground: 150 100% 85%; /* Texto dos cards em verde claro */
+    --popover: 155 20% 10%; /* Popover com tom verde escuro */
+    --popover-foreground: 150 100% 85%; /* Texto do popover em verde claro */
+    --primary: 142 76% 45%; /* Verde vibrante */
+    --primary-foreground: 0 0% 100%; /* Texto branco sobre verde */
+    --secondary: 160 30% 20%; /* Verde escuro para elementos secundários */
+    --secondary-foreground: 150 100% 85%; /* Texto verde claro */
+    --muted: 160 15% 15%; /* Verde acinzentado para elementos desativados */
+    --muted-foreground: 150 30% 70%; /* Texto verde suave para elementos desativados */
+    --accent: 135 100% 50%; /* Verde neon para destaques */
+    --accent-foreground: 0 0% 0%; /* Texto preto sobre verde neon */
+    --destructive: 0 62.8% 30.6%; /* Mantendo o vermelho para erros */
+    --destructive-foreground: 150 100% 85%; /* Texto verde claro */
+    --border: 160 30% 25%; /* Bordas em verde escuro */
+    --input: 160 30% 25%; /* Campos de entrada em verde escuro */
+    --ring: 135 100% 50%; /* Anel de foco em verde neon */
+    --radius: 0.5rem;
+  }
+ 
+  .dark {
+    --background: 160 15% 8%; /* Mesmo que o root para consistência */
+    --foreground: 150 100% 85%;
+    --card: 155 20% 12%;
+    --card-foreground: 150 100% 85%;
+    --popover: 155 20% 10%;
+    --popover-foreground: 150 100% 85%;
+    --primary: 142 76% 45%; /* Verde vibrante */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 160 30% 20%;
+    --secondary-foreground: 150 100% 85%;
+    --muted: 160 15% 15%;
+    --muted-foreground: 150 30% 70%;
+    --accent: 135 100% 50%;
+    --accent-foreground: 0 0% 0%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 150 100% 85%;
+    --border: 160 30% 25%;
+    --input: 160 30% 25%;
+    --ring: 135 100% 50%;
+  }
+
+  .light {
+    --background: 150 30% 97%; /* Fundo claro com tom verde suave */
+    --foreground: 160 38% 20%; /* Texto em verde escuro */
+    --card: 150 30% 98%; /* Cards levemente esverdeados */
+    --card-foreground: 160 38% 20%;
+    --popover: 150 30% 98%;
+    --popover-foreground: 160 38% 20%;
+    --primary: 142 76% 45%; /* Verde vibrante */
+    --primary-foreground: 0 0% 100%; /* Texto branco sobre verde */
+    --secondary: 150 30% 90%; /* Verde muito claro */
+    --secondary-foreground: 160 38% 20%;
+    --muted: 150 30% 95%; /* Verde claro desativado */
+    --muted-foreground: 160 38% 40%;
+    --accent: 135 100% 50%; /* Verde neon */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 150 30% 85%; /* Bordas em verde claro */
+    --input: 150 30% 85%;
+    --ring: 135 100% 50%;
+  }
+}
+ 
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
